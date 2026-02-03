@@ -12,3 +12,13 @@ Hoy aprendí que todo en la computación es una abstracción. Desde una letra ha
 
 ---
 *Progreso documentado el 2 de febrero de 2026.*
+
+Lógica y Pseudocódigo / Logic and Pseudocode:
+- **Búsqueda Binaria (Binary Search):** Aprendí que dividir un problema a la mitad reduce drásticamente el tiempo de ejecución ($O(\log n)$).
+- **Estructuras de Control:** - *Functions:* Acciones específicas (ej. "di hola").
+  - *Loops:* Repetir acciones (ej. "repite 10 veces").
+  - *Conditions:* Decisiones basadas en preguntas (ej. "si el nombre está aquí, abre la página").
+- **Scratch:** Inicié la transición de lenguaje humano a bloques de código visual.
+
+---
+*Actualizado tras 1h 50m de clase - 2 de febrero de 2026.*
