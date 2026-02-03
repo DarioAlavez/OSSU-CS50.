@@ -1,11 +1,14 @@
-# Semana 0: Computación y Scratch 🐱
-*Week 0: Computer Science and Scratch*
+# Semana 0: Fundamentos y Representación de Datos 💻
+*Week 0: Fundamentals and Data Representation*
 
-### Objetivos / Goals:
-- [ ] Entender qué es la computación (Binary, ASCII, Unicode).
-- [ ] Aprender lógica básica con Scratch.
-- [ ] Crear mi primer proyecto visual.
+### Temas aprendidos hoy / Topics learned today:
+- **Binario (Binary):** Cómo las computadoras usan bits (0 y 1) para representar información.
+- **ASCII & Unicode:** La traducción de números a letras y emojis.
+- **Imagen y Sonido:** Cómo los píxeles (RGB) y las notas musicales (MIDI) son, en el fondo, solo números.
+- **Entradas y Salidas:** El concepto de "Input -> Algorithm -> Output".
 
-### Notas de hoy / Today's Notes:
-Hoy he configurado mi entorno profesional en GitHub y he trazado mi hoja de ruta con mi tutor IA. ¡El camino a la ingeniería de software comienza oficialmente!
-*Today I set up my professional GitHub environment and mapped out my roadmap. The journey to software engineering officially begins!*
+### Nota personal / Personal Note:
+Hoy aprendí que todo en la computación es una abstracción. Desde una letra hasta una nota musical, todo se reduce a ceros y unos que la máquina procesa.
+
+---
+*Progreso documentado el 2 de febrero de 2026.*
